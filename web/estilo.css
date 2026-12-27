@@ -1,0 +1,154 @@
+:root {
+  --papel:#faf9f4;
+  --tinta:#1c1c19;
+  --rojo:#bc3513;
+  --gris:#615f58;
+  --regla:#d4d2c9;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --serif:Georgia,"Times New Roman",serif;
+}
+* { box-sizing:border-box }
+body {
+  background:var(--papel); color:var(--tinta); max-width:1200px;
+  margin:auto; padding:0 52px; font:16px/1.55 Arial,Helvetica,sans-serif;
+}
+::selection { background:#ffcfb5; color:var(--tinta) }
+a { color:inherit; text-decoration:none }
+a:hover,button:hover,summary:hover { color:var(--rojo) }
+:focus-visible { outline:2px solid var(--rojo); outline-offset:5px }
+[hidden] { display:none!important }
+.salto { position:fixed; top:-10em; background:var(--papel); padding:12px }
+.salto:focus { top:8px }
+.barra,footer,.portada,.cabecera,.datos,.pasar {
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+}
+.barra { border-bottom:1px solid; padding:23px 0 }
+.autor { display:flex; align-items:center; gap:12px; font:600 23px var(--serif); letter-spacing:-.6px }
+.barra nav { display:flex; gap:32px; font-size:14px }
+footer { border-top:1px solid; margin-top:72px; padding:27px 0 46px; font-size:14px }
+.portada { padding:58px 0 72px }
+.portada > div { flex:1 }
+.figura { display:block; width:43%; height:auto }
+.rotulo,.dia,.ref,small,sup {
+  font:normal 13px/1.5 var(--mono); letter-spacing:.06em; color:var(--rojo);
+}
+.rotulo,.dia,small { text-transform:uppercase }
+.rotulo { display:flex; align-items:center; gap:13px; margin:0 0 22px; letter-spacing:.11em }
+.rotulo::before { content:""; width:28px; height:2px; background:currentColor }
+h1,h2 { font-family:var(--serif); font-weight:400; margin:0; line-height:1.02; letter-spacing:-.05em }
+.portada h1 { font-family:"Times New Roman",serif; font-size:clamp(57px,7vw,88px); line-height:.99 }
+h1 span { color:var(--rojo) }
+.bajada { text-wrap:balance; font:21px/1.45 var(--serif); max-width:42ch; color:#45433e; margin:23px 0 28px }
+.boton {
+  display:inline-flex; align-items:center; gap:27px; padding:13px 21px; border-radius:3px;
+  background:var(--tinta); color:white; font-size:15px;
+}
+.boton span { font:23px/1 var(--serif) }
+.boton:hover { color:white; background:var(--rojo) }
+h2 { font-size:clamp(35px,4vw,46px) }
+sup { vertical-align:top; font-size:14px; letter-spacing:0 }
+#indice,#serie { scroll-margin-top:24px }
+.cabecera { padding-bottom:17px; border-bottom:1.5px solid }
+#buscador { display:flex; align-items:center; gap:10px; padding:6px 0; color:var(--gris) }
+input { width:182px; color:inherit; border:0; background:none; font:15px Arial,sans-serif; padding:5px 0 }
+input::placeholder { color:var(--gris); opacity:1 }
+ol { list-style:none; padding:0; margin:0 }
+ol a { display:grid; grid-template-columns:110px 1fr 115px 45px; align-items:center; gap:8px;
+       padding:19px 0; border-bottom:1px solid var(--regla) }
+.nombre { font:30px/1.2 var(--serif); letter-spacing:-.03em }
+.nombre::first-letter,article h1::first-letter,.pasar span::first-letter { text-transform:uppercase }
+.ref { color:var(--gris); font-size:15px; letter-spacing:0 }
+.ir { font:27px/1 var(--serif); text-align:right; margin-right:6px }
+ol a:hover .ir { transform:translateX(4px) }
+#estado { color:var(--gris); font-size:14px }
+#serie { display:grid; grid-template-columns:1fr 2fr; gap:2em; margin:80px 0; padding-top:30px; border-top:1px solid }
+#serie p { font:21px/1.5 var(--serif); margin:0 0 1em; max-width:61ch }
+#serie a,.anexo a { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.17em }
+article { max-width:694px; margin:42px auto 0; overflow-wrap:anywhere }
+.volver { color:var(--gris); font-size:14px }
+article .rotulo { margin:50px 0 15px }
+article h1 { font-size:clamp(46px,6vw,72px); text-wrap:balance }
+.datos { font-size:14px; color:var(--gris); margin-top:23px; border-bottom:1px solid var(--regla); padding-bottom:22px }
+button { font:inherit; color:var(--rojo); padding:0; border:0; background:none; cursor:pointer; flex-shrink:0 }
+button:hover { text-decoration:underline }
+.ensayo { font:22px/1.62 var(--serif); margin:38px auto 54px }
+.ensayo p { margin:0 0 1.04em; white-space:pre-line }
+blockquote { border-left:2px solid var(--rojo); padding:0 0 0 28px; margin:38px 0; line-height:1.35 }
+blockquote p[lang] { font:italic 21px/1.42 var(--serif); color:var(--gris); margin:14px 0 9px }
+blockquote p:last-of-type { font-size:1.24em; margin-bottom:13px; letter-spacing:-.02em }
+small { display:block }
+blockquote small:last-child { color:var(--gris); font:13px Arial,sans-serif; text-transform:none; letter-spacing:0 }
+.anexo { border-top:1px solid var(--regla); padding:32px 0; line-height:1.65; scroll-margin:20px }
+.anexo h2 { font-size:34px; margin-bottom:24px }
+.anexo ul { padding-left:20px }
+.anexo li { margin-bottom:13px }
+.anexo li::marker { color:var(--rojo) }
+.anexo details { margin-top:21px }
+.anexo details p { color:var(--gris); white-space:pre-line }
+summary { cursor:pointer; color:var(--rojo); font-size:15px }
+code { font: .9em/1.6 var(--mono); background:#eceae2; padding:.1em .22em }
+pre { font-size:15px; background:#22231f; color:#fffdfa; overflow:auto; padding:22px; border-radius:4px }
+pre code { background:none; padding:0 }
+.pasar { border-top:1px solid; margin-top:22px; align-items:flex-start; padding-top:24px }
+.pasar a { max-width:48% }
+.pasar span { display:block; font:24px/1.2 var(--serif); margin-top:10px; letter-spacing:-.025em }
+.pasar a:last-child { text-align:right }
+@media (max-width:950px) {
+  body { padding:0 32px }
+  .portada { padding:48px 0 }
+  .portada h1 { font-size:6.9vw }
+  .bajada { font-size:19px }
+  .figura { width:40% }
+}
+@media (max-width:720px) {
+  body { padding:0 6% }
+  .barra { padding:18px 0 }
+  .barra nav { gap:17px; font-size:13px }
+  .autor { font-size:19px; gap:7px }
+  .autor img { width:26px; height:26px }
+  .acerca { display:none }
+  .portada { display:block; padding:39px 0 28px }
+  .rotulo,.dia,small { font-size:11px }
+  .rotulo { margin-bottom:18px }
+  .portada h1 { font-size:12.5vw }
+  .bajada { margin:19px 0 21px; max-width:40ch }
+  .figura { width:min(76%,310px); margin:18px auto 0 }
+  .boton { padding:10px 16px; font-size:14px }
+  .cabecera { gap:5px; padding-bottom:11px }
+  #buscador { gap:6px }
+  input { width:146px; font-size:14px }
+  ol a { grid-template-columns:auto 1fr auto; gap:4px 16px; padding:16px 0 }
+  .nombre { grid-row:2; grid-column:1/3; font-size:24px }
+  .ref { font-size:12px }
+  .ir { grid-column:3; grid-row:1/3; margin:0; font-size:24px }
+  #serie { display:block; margin:48px 0 }
+  #serie h2 { margin-bottom:23px }
+  #serie p { font-size:19px }
+  footer { margin-top:46px; padding-bottom:28px; font-size:12px }
+  article { margin-top:24px }
+  article .rotulo { margin-top:36px }
+  article h1 { font-size:clamp(39px,10.8vw,58px) }
+  .datos { font-size:13px; margin-top:18px; padding-bottom:17px }
+  .ensayo { margin:26px 0 42px; font-size:20px; line-height:1.54 }
+  blockquote { padding-left:18px; margin:30px 0 }
+  blockquote p[lang] { font-size:19px }
+  .pasar span { font-size:20px }
+  .pasar small { letter-spacing:0 }
+  .anexo { font-size:15px; padding:28px 0 }
+}
+@media (max-width:370px) {
+  .cabecera { flex-wrap:wrap }
+  .datos { flex-wrap:wrap; gap:8px }
+  .autor { font-size:17px }
+  .barra nav { gap:10px }
+  .barra { gap:5px }
+  #buscador { width:100% }
+  input { width:100% }
+}
+@media print {
+  body { background:white; padding:0 }
+  footer,.barra nav,.volver,button,.pasar,.boton,#buscador { display:none }
+  .ensayo { font-size:13pt }
+  blockquote,.anexo li { break-inside:avoid }
+  pre { white-space:pre-wrap; color:black; background:white }
+}

@@ -1,5 +1,7 @@
 # Wittgenstein después de LLM
 
+[Leer la serie en GitHub Pages](https://ljofreflor.github.io/wittgenstein-despues-de-chatgpt/) · [Ir al día 5](https://ljofreflor.github.io/wittgenstein-despues-de-chatgpt/dia-05/)
+
 Lectura del Tractatus, proposición por proposición. Ensayos, Bertrand Russell, estudios sobre modelos de lenguaje y formalizaciones en Lean 4.
 
 **Para empezar** · [La geometría de la verdad](entradas/05.md) plantea una pregunta con una boleta de supermercado. ¿Qué podemos averiguar acerca de lo que queda en el refrigerador si solo nos dejan leer lo que se compró?
@@ -26,6 +28,21 @@ Cada entrega se puede leer de corrido hasta las referencias. Después vienen las
 En el [día 1](entradas/01.md) elegimos representar un mundo por sus respuestas a todas las preguntas elementales. En el [día 5](entradas/05.md) estudiamos qué ocurre si solo podemos ver parte de ese registro. Una igualdad de observaciones y una igualdad de mundos tienen requisitos distintos. La segunda implica la primera para cualquier función de observación. La recíproca exige que esa función distinga los mundos.
 
 Lean comprueba consecuencias de las definiciones escritas. La lectura de Wittgenstein, la elección de un modelo y la fidelidad a los artículos citados requieren revisión humana. Una prueba sobre un ejemplo tampoco certifica el rendimiento de un LLM.
+
+## Publicación
+
+Cada entrada tiene un enlace estable como `dia-05/`. Al integrar cambios en `main`, GitHub Actions comprueba las entradas, ejecuta las pruebas y audita los teoremas. Si todo pasa, genera y publica el sitio en GitHub Pages. Las demás ramas y las propuestas de cambio se verifican sin publicar.
+
+El índice y las páginas se construyen desde `serie.json`, `entradas/` y `Tractatus/`. Todas las entradas del catálogo se publican, incluidas las que llevan la etiqueta de reconstrucción. Para preparar una entrega sin actualizar el sitio, trabaja en una rama y revisa los cambios antes de integrarlos. El repositorio es público.
+
+Para previsualizar el sitio desde la raíz del proyecto, ejecuta estos comandos y abre [la portada local](http://localhost:8000/).
+
+```sh
+python3 -m scripts.sitio
+python3 -m http.server --bind 127.0.0.1 --directory _site 8000
+```
+
+El generador sustituye el directorio `_site/` en cada ejecución. Los estilos y recursos están en `web/`. La fuente de Pages debe ser **GitHub Actions**. Si cambia el dominio o el nombre del repositorio, ajusta `BASE` y `REPO` en `scripts/sitio.py`.
 
 ## Reproducir
 
