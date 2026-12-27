@@ -1,0 +1,82 @@
+[
+  {
+    "dia": 1,
+    "proposicion": "1",
+    "aleman": "Die Welt ist alles, was der Fall ist.",
+    "traduccion": "El mundo es todo cuanto efectivamente se da",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://aclanthology.org/2022.acl-long.229/"
+  },
+  {
+    "dia": 2,
+    "proposicion": "1.1",
+    "aleman": "Die Welt ist die Gesamtheit der Tatsachen, nicht der Dinge.",
+    "traduccion": "El mundo es la totalidad de los hechos, no de las cosas",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://arxiv.org/abs/2309.12288"
+  },
+  {
+    "dia": 3,
+    "proposicion": "1.11",
+    "aleman": "Die Welt ist durch die Tatsachen bestimmt und dadurch, dass es alle Tatsachen sind.",
+    "traduccion": "El mundo está determinado por los hechos y por ser estos todos los hechos",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://arxiv.org/abs/2506.09038"
+  },
+  {
+    "dia": 4,
+    "proposicion": "1.12",
+    "aleman": "Denn, die Gesamtheit der Tatsachen bestimmt, was der Fall ist und auch, was alles nicht der Fall ist.",
+    "traduccion": "Pues la totalidad de los hechos determina lo que es el caso y también todo lo que no es el caso",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://aclanthology.org/2023.starsem-1.10/"
+  },
+  {
+    "dia": 5,
+    "proposicion": "1.13",
+    "aleman": "Die Tatsachen im logischen Raum sind die Welt.",
+    "traduccion": "Los hechos en el espacio lógico son el mundo",
+    "origen": "Último borrador del hilo del día 5",
+    "estudio": "https://arxiv.org/abs/2310.06824"
+  },
+  {
+    "dia": 6,
+    "proposicion": "1.2",
+    "aleman": "Die Welt zerfällt in Tatsachen.",
+    "traduccion": "El mundo se descompone en hechos",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://aclanthology.org/2023.emnlp-main.741/"
+  },
+  {
+    "dia": 7,
+    "proposicion": "1.21",
+    "aleman": "Eines kann der Fall sein oder nicht der Fall sein und alles übrige gleich bleiben.",
+    "traduccion": "Algo puede ser o no ser el caso y todo lo demás permanecer igual",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://arxiv.org/abs/2202.05262"
+  },
+  {
+    "dia": 8,
+    "proposicion": "2",
+    "aleman": "Was der Fall ist, die Tatsache, ist das Bestehen von Sachverhalten.",
+    "traduccion": "Lo que es el caso, el hecho, es el darse de estados de cosas",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://aclanthology.org/2023.emnlp-main.615/"
+  },
+  {
+    "dia": 9,
+    "proposicion": "2.01",
+    "aleman": "Der Sachverhalt ist eine Verbindung von Gegenständen. (Sachen, Dingen.)",
+    "traduccion": "El estado de cosas es una conexión de objetos (cosas, entidades)",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://arxiv.org/abs/2309.12288"
+  },
+  {
+    "dia": 10,
+    "proposicion": "2.011",
+    "aleman": "Es ist dem Ding wesentlich, der Bestandteil eines Sachverhaltes sein zu können.",
+    "traduccion": "Es esencial a la cosa poder ser parte constitutiva de un estado de cosas",
+    "origen": "Borrador reconstruido",
+    "estudio": "https://aclanthology.org/2021.emnlp-main.779/"
+  }
+]

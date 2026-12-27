@@ -1,0 +1,25 @@
+name: Entradas y Lean
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Comprobar las entradas y probar el verificador
+        run: |
+          python3 scripts/verificar.py --editorial
+          python3 -m unittest discover -s tests -v
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1
+        with:
+          auto-config: "false"
+          build: "true"
+      - name: Cotejar el blog con Lean y auditar los teoremas
+        run: python3 scripts/verificar.py

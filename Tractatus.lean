@@ -1,0 +1,10 @@
+import Tractatus.Dia01
+import Tractatus.Dia02
+import Tractatus.Dia03
+import Tractatus.Dia04
+import Tractatus.Dia05
+import Tractatus.Dia06
+import Tractatus.Dia07
+import Tractatus.Dia08
+import Tractatus.Dia09
+import Tractatus.Dia10
